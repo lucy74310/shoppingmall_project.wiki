@@ -21,9 +21,9 @@
 >   - 상품의 재고는 상품/진열관리에서 확인할 수 있습니다.
 
 ### 3. 사용자 시나리오
-   ![유저 시나리오](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C/user_scenario_submit.png)
+   ![유저 시나리오](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/user_scenario_submit.png)
 
-![순서도](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C/%EC%9C%A0%EC%A0%80%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A47.png)
+![순서도](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/%EC%9C%A0%EC%A0%80%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A47.png)
 
 
 
@@ -36,14 +36,15 @@
 #### 물리ERD
 ![쇼핑몰 ERD](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/%EB%AC%BC%EB%A6%ACerd.png)
 
-- 상품옵션 테이블
- 상품마다 옵션의 이름 또는 갯수가 다를 수 있으므로 옵션의 유연한 처리가 가능하도록 옵션과 옵션 하위의 항목들이 담기는 세부옵션 테이블을 만들었습니다.  
+- 상품옵션 테이블 
+ 상품마다 옵션의 이름 또는 갯수가 다를 수 있으므로 옵션의 유연한 처리가 가능하도록 옵션과 옵션 하위의 항목들이 담기는 세부옵션 테이블을 만들었습니다.
 
 - 분류(카테고리) 테이블
  분류의 깊이를 유연하게 설정할 수 있도록 ( 대분류 > 중분류 > 소분류 > 상세분류 ... ) 분류 깊이 별로 테이블을 만들기 보다 상위번류번호를 통해 하위 분류들을 추적하는 방식의 카테고리 테이블을 설계하였습니다. 
 
 - 약관정책 테이블
  기능의 확장에 따라 필요한 정보들이 다양해지면, 그에 따른 약관 또한 늘어날 것이므로 약관정책 테이블과 약관과 사용자의 동의여부를 알려주는 약관동의여부 테이블을 만들었습니다. 
+
 - 배송지 테이블
  회원의 경우 주문시 주소를 편리하게 입력하기 위해 여러 주소를 저장해놓고 불러올 수 있도록 설계하였습니다
 
