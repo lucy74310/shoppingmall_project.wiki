@@ -28,7 +28,7 @@ __관리자 기능__
    ㄴ 순서도와 같이 다이어그램으로 표시하여 주세요.
    ![유저 시나리오](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C/user_scenario_submit.png)
 
-![순서도]([https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C/%EC%9C%A0%EC%A0%80%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A47.png](https://github.com/lucy74310/shoppingmall_project/blob/master/1주차과제/유저시나리오7.png))
+![순서도](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C/%EC%9C%A0%EC%A0%80%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A47.png)
 
 
 
