@@ -23,7 +23,7 @@
 ### 3. 사용자 시나리오
    ![유저 시나리오](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/user_scenario_submit.png)
 
-![순서도](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/%EC%9C%A0%EC%A0%80%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A47.png)
+![순서도](https://github.com/lucy74310/shoppingmall_project/blob/master/1%EC%B0%A8/userscenario_forsubmit.png)
 
 
 
